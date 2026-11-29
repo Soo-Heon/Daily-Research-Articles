@@ -1,0 +1,77 @@
+{
+  "date": "2026-11-29",
+  "days_back": 1,
+  "threshold": 6,
+  "queries_run": 10,
+  "articles_found": 2,
+  "articles_scored": 2,
+  "articles_above_threshold": 0,
+  "results": [
+    {
+      "article": {
+        "pmid": "43104126",
+        "title": "SENNA: hypothesis-driven spatial omics analysis via curve-based coordinate systems.",
+        "abstract": "Current frameworks for spatial omics analysis provide limited support for researchers to design analyses that leverage prior knowledge, such as tissue morphology or visually defined regions with marker overexpression. Here, we present SENNA (Spatial Expression aNalysis with spliNe Axes), a framework that mathematically projects spots onto their closest point on a user-defined curve axis and models continuous spatial variation along the mapped coordinates. Given a curve axis that represents a specific path or a region boundary, SENNA transforms the original spatial coordinates into a new system defined by position along and distance from the axis. This transformation relies on mathematical projection rather than heuristic approximation, enabling precise spot positioning. Researchers can leverage this new system in their tailored downstream analysis, including spatial variable gene (SVG) identification along spatial trajectory and cell-type trends visualization from tumor periphery to core. We also demonstrate SENNA's versatility across spatial multi-omics platforms beyond SRT.",
+        "journal": "Molecular systems biology",
+        "authors": [
+          "Minseok Lee",
+          "Dong Ryeol Shin",
+          "Yongjae Kim",
+          "Yoonho Lee",
+          "Brian H Lee",
+          "Hyo Jeong Nam"
+        ],
+        "pub_date": "2026-Nov-27",
+        "doi": "10.1038/s44320-026-00258-x",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43104126/",
+        "journal_canonical": "Molecular Systems Biology"
+      },
+      "score": {
+        "relevance_score": 5,
+        "topic_match": "MFDS",
+        "summary_kr": "본 논문은 공간 오믹스(spatial omics) 데이터 분석을 위한 SENNA 프레임워크를 제시한다. 사용자가 정의한 곡선 축을 기준으로 공간 좌표를 변환하여 조직 형태학이나 마커 과발현 영역 같은 사전 지식을 활용한 가설 기반 분석을 가능하게 한다. 공간 변수 유전자(SVG) 식별 및 종양 주변부에서 중심부까지의 세포 유형 변화 추적 등 다양한 하위 분석에 적용할 수 있으며, SRT 외 여러 공간 멀티오믹스 플랫폼에 활용 가능하다.",
+        "key_points": [
+          "공간 멀티오믹스 데이터의 가설 기반 분석 프레임워크 제시",
+          "수학적 투영 기반 좌표계 변환으로 정밀한 공간 위치 파악",
+          "다양한 공간 오믹스 플랫폼 간 호환성 및 확장성 입증"
+        ],
+        "reason": "다중오믹스 통합 분석 방법론으로서 MFDS 연구와 방법론 차원에서 부분 관련이 있으나, 만성질환 임상 데이터/코호트/EHR/약물반응 예측과는 직접 무관하고 종양 조직 분석 중심이므로 관련성이 제한적이다."
+      },
+      "project": "MFDS",
+      "subtopic": "Multi-omics × 만성질환"
+    },
+    {
+      "article": {
+        "pmid": "43104081",
+        "title": "Genome-wide association analyses of suicidality identify 77 loci and implicate subcortical brain regions and synaptic pathways.",
+        "abstract": "Suicidality contributes substantially to global morbidity and mortality, yet, despite its heritability, its biological etiology remains largely elusive. Here we conducted multi-ancestry genome-wide association study meta-analyses of suicidal ideation (259,747 cases), suicide attempt (64,993 cases), suicide death (9,197 cases) and suicidal behavior (suicide attempt/death, 75,300 cases), across 54 cohorts (for example, the Psychiatric Genomics Consortium, Million Veteran Program and UK Biobank). We identified 77 significant loci across meta-analyses, including 59 previously unreported for suicidality. Single-nucleotide polymorphism-based heritability ranged from 2.0% to 6.7%, and there were strong, yet incomplete, genetic correlations between suicidality phenotypes (0.70-0.88). Fine-mapping prioritized putative causal single-nucleotide polymorphisms and 20 credible genes. Enrichment analyses implicated synaptic pathways and neuronal populations predominantly in subcortical brain regions (for example, amygdala excitatory, medium spiny and hippocampal CA1-3). Together, these findings establish suicidality as a polygenic set of traits with both shared and distinct genetic influences, providing a foundation for future studies of suicide biology and etiology.",
+        "journal": "Nature genetics",
+        "authors": [
+          "Sarah M C Colbert",
+          "Maria Koromina",
+          "Alexander S Hatoum",
+          "Mallory Stephenson",
+          "Alexis C Edwards",
+          "Emma C Johnson"
+        ],
+        "pub_date": "2026-Nov-27",
+        "doi": "10.1038/s41588-026-02789-3",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43104081/",
+        "journal_canonical": "Nature Genetics"
+      },
+      "score": {
+        "relevance_score": 3,
+        "topic_match": "없음",
+        "summary_kr": "본 연구는 54개 코호트(정신질환 유전체학 협회, 백만 재향군인 프로그램, UK Biobank 등)의 다인종 메타분석을 통해 자살성향(자살 사상, 자살 시도, 자살 사망)과 관련된 77개의 유의미한 유전체 위치를 규명했습니다. 단일염기다형성 기반 유전율은 2.0~6.7% 범위이며, 세밀한 지도 작성을 통해 20개의 신뢰도 높은 인과 유전자를 도출했습니다. 풍부성 분석 결과 편도체, 해마, 중간 가시 뉴런 등 피질하 뇌 영역의 시냅스 경로가 자살성향과 연관되어 있음을 밝혀냈습니다.",
+        "key_points": [
+          "다인종 메타분석 기반 대규모 GWAS (277,937명 케이스 포함)",
+          "신경계 경로와 뇌 지역 특이적 생물학적 메커니즘 규명",
+          "정신질환 관련 유전체 연구 (정밀의료 측면의 약물 반응 예측과 무관)"
+        ],
+        "reason": "정신질환 관련 GWAS 메타분석으로 다중오믹스 및 대규모 코호트 활용은 있으나, MFDS 과제의 핵심 대상 질환(당뇨/심혈관/MASLD/CKD/뇌졸중)과 무관하고, 약물반응/약물유해반응 예측이나 임상 치료 최적화와 직접 연결되지 않습니다."
+      },
+      "project": "MFDS",
+      "subtopic": "오믹스 × 약물반응"
+    }
+  ]
+}
