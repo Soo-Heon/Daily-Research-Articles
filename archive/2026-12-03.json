@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-03",
+  "days_back": 1,
+  "threshold": 6,
+  "queries_run": 10,
+  "articles_found": 2,
+  "articles_scored": 2,
+  "articles_above_threshold": 0,
+  "results": [
+    {
+      "article": {
+        "pmid": "43126902",
+        "title": "Multi-omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro B lymphopoiesis.",
+        "abstract": "Human bone marrow becomes the site of B lymphopoiesis from the second trimester of pregnancy onward. Prenatal and adult B cell progenitors contribute differently to hematopoietic malignancies, with an unclear molecular basis. Here we created a single-cell atlas of gene expression and chromatin accessibility from over 1.5 million bone marrow cells covering immune and stromal compartments across the human lifespan. Integration of our cohort with public datasets resolved intrinsic and extrinsic regulators of prenatal and adult B lymphopoiesis. Despite similar B cell developmental trajectories, we identify a postnatal 'preProB-like' population and uncover prenatal cells with leukemia-associated features, including enhanced proliferation, higher RAG1/RAG2 activity, extrinsic IL7 signaling and reduced bone marrow retention. Our dataset informed a feeder-free protocol for B cell precursor generation from human induced pluripotent stem cells. Together, our in vivo and in vitro atlas provides a resource for investigating the molecular features of B lymphopoiesis and hematological malignancies.",
+        "journal": "Nature genetics",
+        "authors": [
+          "Roser Vilarrasa-Blasi",
+          "Seungjoon Kim",
+          "Jakov Korzhenevich",
+          "Franziska M Schmidt",
+          "J Patrick Pett",
+          "Batuhan Cakir"
+        ],
+        "pub_date": "2026-Dec-02",
+        "doi": "10.1038/s41588-026-02836-z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43126902/",
+        "journal_canonical": "Nature Genetics"
+      },
+      "score": {
+        "relevance_score": 3,
+        "topic_match": "없음",
+        "summary_kr": "본 연구는 150만 개 이상의 골수 세포에서 단일세포 수준의 유전자 발현과 크로마틴 접근성을 분석하여 태아와 성인 단계의 B 림프구형성에 관련된 분자 기전을 규명했습니다. 다중오믹스 데이터를 통합하여 태아 B 세포 전구체에서 백혈병 관련 특징(증가된 증식, RAG1/RAG2 활성, IL7 신호전달)을 발견했습니다. 연구 결과는 인간 유도만능줄기세포(iPSC)에서 B 세포 전구체 생성을 위한 무혈청 프로토콜 개발에 활용되었습니다.",
+        "key_points": [
+          "단일세포 멀티오믹스(scRNA-seq + scATAC-seq) 분석으로 조혈 및 기질 세포 특성화",
+          "태아 vs 성인 B 림프구형성의 발달 단계별 분자 차이 규명",
+          "혈액계 악성종양 발생기전 이해를 위한 세포 아틀라스 제시"
+        ],
+        "reason": "다중오믹스 기술과 코호트 기반 분석을 사용했으나, 주요 관심 질환(당뇨, 심혈관질환, MASLD, CKD 등)과 무관하고 혈액암·발달생물학 중심으로 임상적 적용성이 제한적이어서 관련성이 낮습니다."
+      },
+      "project": "MFDS",
+      "subtopic": "코호트/바이오뱅크 × 다중오믹스 × AI"
+    },
+    {
+      "article": {
+        "pmid": "43126126",
+        "title": "Single-cell morpho-molecular foundation modeling from histopathology with PAST.",
+        "abstract": "Histology alone cannot resolve morphologically similar cells with divergent molecular states, rare subclones, or immune niches that shape outcome and therapy response. Pathology foundation models have transformed cancer image analysis but lack single-cell molecular grounding. Here, we present PAST, a single-cell morpho-molecular foundation model trained on ∼20 million paired cell image-transcriptome instances from 49 tissue sections (42 human sections from 40 patients and 7 mouse sections) spanning 15 tumor and tissue contexts. By jointly encoding cellular morphology and gene expression, PAST learns unified cross-modal representations that enable single-cell gene-expression prediction, virtual immunohistochemistry, and multimodal survival analysis from routine H&E slides. A foundation model calibration paradigm further enables cross-platform transfer and inference of biologically plausible cell-cell communication from histology. Across cancers and tasks, PAST outperforms existing approaches, with the largest gains under cross-cancer generalization, providing a versatile framework for high-resolution spatial-omics and precision oncology.",
+        "journal": "Cell systems",
+        "authors": [
+          "Changchun Yang",
+          "Haoyang Li",
+          "Yushuai Wu",
+          "Yilan Zhang",
+          "Yifeng Jiao",
+          "Yu Zhang"
+        ],
+        "pub_date": "2026-Dec-02",
+        "doi": "10.1016/j.cels.2026.101786",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43126126/",
+        "journal_canonical": "Cell Systems"
+      },
+      "score": {
+        "relevance_score": 5,
+        "topic_match": "MFDS",
+        "summary_kr": "본 연구는 조직병리학 H&E 슬라이드에서 단일세포 수준의 형태-분자 정보를 통합하는 파운데이션 모델 PAST를 제시했다. 약 2천만 개의 세포 이미지-전사체 쌍 데이터(42개 인간 조직, 7개 마우스 조직)로 학습하여 단일세포 유전자발현 예측, 가상 면역조직화학, 생존 분석을 가능하게 했다. 교차-암종 일반화에서 우수한 성능을 보였으며, 이는 정밀 종양학 및 공간-오믹스 분석을 위한 다목적 프레임워크를 제공한다.",
+        "key_points": [
+          "다중오믹스 통합: 조직형태학(morphology)과 전사체(transcriptome) 데이터의 cross-modal 통합 학습",
+          "파운데이션 모델 기반 접근: 대규모 단일세포 데이터(2천만 인스턴스)를 활용한 self-supervised 학습",
+          "정밀의료 응용: H&E 슬라이드만으로 유전자발현 예측 및 치료반응 예측 가능"
+        ],
+        "reason": "다중오믹스 통합, 파운데이션 모델, 정밀의료 측면에서 MFDS 과제와 부분적 연관이 있으나, 암 종양학 중심이고 당뇨/심혈관/대사질환 등 우리 연구실의 주요 대상 질환이 아니며, EHR/RWD/코호트 활용 없이 제한된 조직 샘플 기반이므로 관련성이 중간 수준이다."
+      },
+      "project": "MFDS",
+      "subtopic": "EHR/RWD × 오믹스 × 정밀의료"
+    }
+  ]
+}
