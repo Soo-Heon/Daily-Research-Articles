@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-04",
+  "days_back": 1,
+  "threshold": 6,
+  "queries_run": 10,
+  "articles_found": 1,
+  "articles_scored": 1,
+  "articles_above_threshold": 0,
+  "results": [
+    {
+      "article": {
+        "pmid": "43126902",
+        "title": "Multi-omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro B lymphopoiesis.",
+        "abstract": "Human bone marrow becomes the site of B lymphopoiesis from the second trimester of pregnancy onward. Prenatal and adult B cell progenitors contribute differently to hematopoietic malignancies, with an unclear molecular basis. Here we created a single-cell atlas of gene expression and chromatin accessibility from over 1.5 million bone marrow cells covering immune and stromal compartments across the human lifespan. Integration of our cohort with public datasets resolved intrinsic and extrinsic regulators of prenatal and adult B lymphopoiesis. Despite similar B cell developmental trajectories, we identify a postnatal 'preProB-like' population and uncover prenatal cells with leukemia-associated features, including enhanced proliferation, higher RAG1/RAG2 activity, extrinsic IL7 signaling and reduced bone marrow retention. Our dataset informed a feeder-free protocol for B cell precursor generation from human induced pluripotent stem cells. Together, our in vivo and in vitro atlas provides a resource for investigating the molecular features of B lymphopoiesis and hematological malignancies.",
+        "journal": "Nature genetics",
+        "authors": [
+          "Roser Vilarrasa-Blasi",
+          "Seungjoon Kim",
+          "Jakov Korzhenevich",
+          "Franziska M Schmidt",
+          "J Patrick Pett",
+          "Batuhan Cakir"
+        ],
+        "pub_date": "2026-Dec-02",
+        "doi": "10.1038/s41588-026-02836-z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43126902/",
+        "journal_canonical": "Nature Genetics"
+      },
+      "score": {
+        "relevance_score": 3,
+        "topic_match": "없음",
+        "summary_kr": "본 연구는 150만 개 이상의 골수 세포에서 단일세포 수준의 유전자 발현과 크로마틴 접근성을 분석한 다중오믹스 아틀라스를 구축했습니다. 태아와 성인 단계의 B 림프구 발생 과정의 분자적 기전을 규명하고, 백혈병 관련 특징을 가진 태아 세포 집단을 발견했습니다. 이를 바탕으로 유도만능줄기세포(iPSC)에서 B 세포 전구체를 생성하는 무혈청 프로토콜을 개발했습니다.",
+        "key_points": [
+          "단일세포 멀티오믹스(scRNA-seq + scATAC-seq) 기반 대규모 골수 세포 아틀라스 구축",
+          "태아 vs 성인 B 림프구 발생의 발달 궤적 및 분자 조절 기전 규명",
+          "혈액종양학 기초연구 중심으로 정밀의료 응용과 거리 있음"
+        ],
+        "reason": "다중오믹스와 코호트 데이터 활용은 부합하나, 혈액암·골수 발달 기초 연구로서 MFDS의 주요 질환(당뇨/심혈관/MASLD/CKD/뇌졸중)과 무관하고 DGDB, GDM 과제와도 직접 연관성이 없습니다."
+      },
+      "project": "MFDS",
+      "subtopic": "코호트/바이오뱅크 × 다중오믹스 × AI"
+    }
+  ]
+}
