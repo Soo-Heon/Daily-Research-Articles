@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-09",
+  "days_back": 1,
+  "threshold": 6,
+  "queries_run": 10,
+  "articles_found": 1,
+  "articles_scored": 1,
+  "articles_above_threshold": 1,
+  "results": [
+    {
+      "article": {
+        "pmid": "43153221",
+        "title": "Intermittently Scanned Continuous Glucose Monitoring in Gestational Diabetes: A Randomized Clinical Trial.",
+        "abstract": "IMPORTANCE: Intermittently scanned continuous glucose monitoring (isCGM) has not been adequately evaluated in gestational diabetes using CGM-derived metrics because previous trials relied on self-monitoring of blood glucose (SMBG)-based outcomes. OBJECTIVE: To compare isCGM with SMBG in women with gestational diabetes, alongside pregnancy, postpartum metabolic, and treatment satisfaction outcomes. DESIGN, SETTING, AND PARTICIPANTS: This multicenter, parallel-group, open-label randomized clinical trial was conducted at 4 Korean hospitals. Women with gestational diabetes diagnosed at 24 to 28 weeks of gestation were enrolled from January 20, 2022, to January 29, 2024, and followed up until 6 to 12 weeks post partum (last follow-up, May 2024). INTERVENTIONS: Participants were randomly assigned 1:1 to isCGM or SMBG until delivery. MAIN OUTCOMES AND MEASURES: The primary outcome was percentage of time within the target glucose range (time in range [TIR]) of 63 to 140 mg/dL at 36 weeks of gestation. Secondary outcomes included additional CGM metrics, pregnancy and neonatal outcomes, postpartum metabolic parameters, monitoring frequency, and treatment satisfaction (Diabetes Treatment Satisfaction Questionnaire). RESULTS: Of 100 randomized women (mean [SD] age, 35.5 [3.2] years), 93 were included in the modified intention-to-treat analysis (50 in the isCGM group and 43 in the SMBG group). At 36 weeks, TIR of 63 to 140 mg/dL did not differ between groups (mean [SD], 94.8% [4.3%] vs 94.4% [5.0%]; adjusted mean difference [AMD], 0.70 percentage points; 95% CI, -1.22 to 2.62 percentage points). Monitoring frequency (mean [SD], 97.9% [4.6%] vs 79.0% [28.8%] achieving ≥4 times daily; AMD, 18.5 percentage points; 95% CI, 10.7-26.3 percentage points) and treatment satisfaction (mean [SD], 30.6 [5.0] vs 28.1 [5.4]; AMD, 2.28; 95% CI, 0.03-4.53) were higher in the isCGM vs the SMBG group. Pregnancy, neonatal, and postpartum metabolic outcomes were generally similar. Infants small for gestational age were numerically less frequent with isCGM (1 [2.0%] vs 4 [9.3%]), although the difference was not significant in unadjusted or sensitivity analyses. Post hoc exploratory analyses showed higher TIR of 70 to 140 mg/dL and lower time below range of less than 70 mg/dL with isCGM in covariate-adjusted but not unadjusted analyses. CONCLUSIONS AND RELEVANCE: In this randomized clinical trial of women with gestational diabetes who achieved excellent glycemic control, isCGM did not improve TIR of 63 to 140 mg/dL vs SMBG but increased monitoring frequency and treatment satisfaction. The numerically lower frequency of small for gestational age and post hoc glycemic differences remain hypothesis-generating. TRIAL REGISTRATION: ClinicalTrials.gov Identifier: NCT06031987.",
+        "journal": "JAMA network open",
+        "authors": [
+          "Sun-Joon Moon",
+          "Kyung-Wook Kim",
+          "Kyung-Soo Kim",
+          "So Young Ock",
+          "Se Eun Park",
+          "Yoon-Hee Choi"
+        ],
+        "pub_date": "2026-Dec-01",
+        "doi": "10.1001/jamanetworkopen.2026.48022",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43153221/",
+        "journal_canonical": "JAMA Network Open"
+      },
+      "score": {
+        "relevance_score": 9,
+        "topic_match": "GDM",
+        "summary_kr": "본 연구는 임신성당뇨 환자 100명을 대상으로 간헐적 스캔 연속혈당측정(isCGM)과 자가혈당측정(SMBG)을 비교하는 다기관 무작위대조임상시험이다. 임신 24~28주에 진단된 GDM 환자를 1:1로 배정하여 분만까지 추적하고 산후 6~12주까지 follow-up했다. 주요 결과로 36주 시점의 목표혈당범위(TIR, 63-140 mg/dL) 비율은 두 군 간 유사했으나(94.8% vs 94.4%), isCGM 군에서 모니터링 빈도와 치료만족도가 유의하게 높았으며, 소천체아 발생 빈도가 수치적으로 낮은 경향을 보였다.",
+        "key_points": [
+          "GDM 환자를 대상으로 CGM 기반 메트릭(TIR, time below range 등)을 직접 평가한 RCT",
+          "CGM(isCGM) vs SMBG 비교를 통한 GDM 모니터링 방법론 비교 연구",
+          "산후 대사 매개변수 및 임신/신생아 결과를 포함한 GDM→산후 단기 추적 데이터"
+        ],
+        "reason": "GDM 코호트에서 CGM 기술을 직접 평가하고 CGM-derived metrics를 주요 결과로 측정했으며, 산후 대사 결과까지 포함하여 GDM×CGM 프로젝트와 완벽하게 일치하는 고품질 임상시험이기 때문이다."
+      },
+      "project": "GDM",
+      "subtopic": "GDM × CGM"
+    }
+  ]
+}
