@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-10",
+  "days_back": 1,
+  "threshold": 6,
+  "queries_run": 10,
+  "articles_found": 1,
+  "articles_scored": 1,
+  "articles_above_threshold": 0,
+  "results": [
+    {
+      "article": {
+        "pmid": "43159808",
+        "title": "APOE ε4-associated systemic immune endophenotype in amyotrophic lateral sclerosis: a longitudinal proteomic biomarker study.",
+        "abstract": "BACKGROUND: Amyotrophic lateral sclerosis is clinically and biologically heterogeneous, yet genetic modifiers are typically evaluated only through their effect on clinical trajectories. The apolipoprotein E ε4 allele (APOE ε4), the principal genetic risk factor for Alzheimer's disease, has repeatedly shown no clear association with amyotrophic lateral sclerosis phenotype and has therefore been treated as biologically uninformative in this disease. We tested the alternative hypothesis that APOE ε4 defines a molecular endophenotype that is stable, systemically measurable, and clinically informative independent of overt clinical stratification. METHODS: Using the Answer ALS cohort, we combined longitudinal clinical outcomes, patient induced pluripotent stem cell-derived motor neuron multi-omic profiling (chromatin accessibility, transcriptomics, label-free proteomics), and plasma proteomic profiling across repeated study visits. Supervised machine learning was used for multivariate feature detection, and linear mixed-effects models quantified longitudinal stability and associations with functional decline. FINDINGS: Plasma proteomics identified a 44 protein APOE ε4-associated signature that classified genotype with high accuracy in amyotrophic lateral sclerosis (area under the curve 0.98) and in non-amyotrophic lateral sclerosis motor neuron disease (area under the curve 0.86), was strongly enriched for immune and inflammatory biology, and was highly stable across serial visits. Three proteins within this signature, PHGDH, TBCA, and neurofilament light, tracked functional decline, and a composite score stratified fast versus slow progressors. This composite was already elevated in APOE ε4 carriers at baseline, including in neurologically unimpaired controls. In contrast, APOE ε4 showed no effect on longitudinal motor, cognitive, or neuropsychiatric trajectories and no reproducible signal in motor neuron multi-omics. INTERPRETATION: APOE ε4 is associated with a persistent, immune-enriched, plasma-detectable endophenotype in amyotrophic lateral sclerosis that is absent from motor neuron profiling yet relates to disease progression, offering a genotype informed framework for biomarker stratification and therapeutic prioritisation in clinically heterogeneous neurodegenerative disease. FUNDING: This work was supported by the Australian Government's Medical Research Future Fund MRF2040081 (C.A.F. and A.S.); philanthropic funding from Paul & Valeria Ainsworth Family (C.A.F.), Neil and Norma Hill Foundation (C.A.F.), John & Anne Leece Family (A.S.), Answer ALS Foundation (J.D.R.), and Robert Packard Center for ALS Research at Johns Hopkins University (J.D.R.); and the National Institutes of Health R35NS132179 (J.D.R.).",
+        "journal": "EBioMedicine",
+        "authors": [
+          "Artur Shvetcov",
+          "Shannon Thomson",
+          "Sterling Kwan",
+          "Terri G Thompson",
+          "Jeffrey D Rothstein",
+          "Caitlin A Finney"
+        ],
+        "pub_date": "2026-Dec-09",
+        "doi": "10.1016/j.ebiom.2026.106593",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43159808/",
+        "journal_canonical": "EBioMedicine"
+      },
+      "score": {
+        "relevance_score": 3,
+        "topic_match": "없음",
+        "summary_kr": "본 연구는 Answer ALS 코호트를 활용하여 APOE ε4 대립유전자와 근위축성측삭경화증(ALS)의 연관성을 다중오믹스 기반으로 분석했습니다. 종단 임상 데이터, iPSC 유래 운동신경세포의 다중오믹스(크로마틴 접근성, 전사체, 단백질체), 그리고 반복 방문 혈장 단백질체를 통합하여 APOE ε4 연관 44개 단백질 시그니처를 발굴했습니다. 이 시그니처는 면역/염증 생물학으로 풍부하며 질환 진행을 예측하고 빠른/느린 진행자를 층별화했으나, 임상 궤적에는 영향을 주지 않았습니다.",
+        "key_points": [
+          "코호트 기반 종단 연구 설계 + 다중오믹스 통합 분석 (임상/세포/혈장 수준)",
+          "감독학습 기반 바이오마커 발굴 및 질환 진행 예측 모델",
+          "신경퇴행성질환(ALS)이므로 당뇨/대사질환 연구과제와 직접 무관"
+        ],
+        "reason": "다중오믹스, 코호트, 바이오마커 등 방법론 키워드는 일치하나 질환이 ALS(신경퇴행성)로 당뇨/심혈관/MASLD 등 우리 연구실 주요 질환 대상과 근본적으로 다르며, GDM/T2D 과제와도 무관하므로 관련성이 매우 낮습니다."
+      },
+      "project": "MFDS",
+      "subtopic": "코호트/바이오뱅크 × 다중오믹스 × AI"
+    }
+  ]
+}
