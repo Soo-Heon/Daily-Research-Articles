@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-11",
+  "days_back": 1,
+  "threshold": 6,
+  "queries_run": 10,
+  "articles_found": 3,
+  "articles_scored": 3,
+  "articles_above_threshold": 2,
+  "results": [
+    {
+      "article": {
+        "pmid": "43166713",
+        "title": "sTREM2 enhances CD4+ T cell activation and drives T cell-mediated rejection following liver transplantation.",
+        "abstract": "BACKGROUND & AIMS: T cell-mediated rejection (TCMR) remains a major complication after liver transplantation (LT), and the immune mechanisms underlying TCMR progression are incompletely understood. Soluble triggering receptor expressed on myeloid cells 2 (sTREM2) is a myeloid-derived soluble mediator with emerging immunomodulatory functions. We investigated the clinical relevance and mechanistic role of sTREM2 in TCMR. METHODS: Plasma sTREM2 was measured in pediatric LT recipients from two centers and in an independent adult population including recipients with TCMR, drug-induced liver injury (DILI), or no rejection. Cellular sources and immunological effects were examined using single-cell RNA sequencing, murine orthotopic LT and hepatic ischemia/reperfusion injury (IRI) models, lymphocyte-deficient and macrophage-depleted models, T cell reconstitution, transcriptomics, affinity purification-mass spectrometry, gene silencing, and functional assays. RESULTS: Plasma sTREM2 was preferentially elevated in pediatric LT recipients with biopsy-proven TCMR and correlated with histological severity; these findings were validated in additional pediatric and adult populations. IRI induced a rapid, transient increase in sTREM2, whereas levels remained elevated during murine TCMR. TREM2 expression was enriched in intragraft macrophages, implicating these cells as a potential source of sTREM2. Exogenous sTREM2 enhanced T cell activation and aggravated TCMR. Mechanistically, sTREM2 bound surface-accessible RalA on activated T cells and amplified ERK-MAPK signaling. RalA haploinsufficiency in adoptively transferred T cells attenuated sTREM2-mediated aggravation of rejection. A TREM2-targeting antibody (4D9) reduced sTREM2 generation, T cell activation, and allograft injury. CONCLUSIONS: sTREM2 is a context-dependent indicator of TCMR-associated immune activation and shows distinct temporal kinetics in TCMR versus IRI. By amplifying CD4+ T cell activation through RalA-dependent ERK-MAPK signaling, sTREM2 defines an innate-adaptive immune crosstalk axis and represents a potential therapeutic target after LT. IMPACT AND IMPLICATIONS: TCMR diagnosis still relies on liver biopsy because conventional liver tests cannot reliably distinguish rejection from other causes of graft injury. We identify circulating sTREM2 as a context-dependent indicator of intragraft immune activation associated with TCMR, and uncover a macrophage-sTREM2-RalA-T cell pathway that directly promotes allograft injury. These findings support evaluating sTREM2 as a complementary component of multi-marker rejection surveillance, and suggest that therapeutic strategies limiting pathogenic sTREM2 while preserving membrane-bound TREM2 may offer a more selective approach to controlling alloimmune injury.",
+        "journal": "Journal of hepatology",
+        "authors": [
+          "Aiwei Zhou",
+          "Qi Pan",
+          "Hongyuan Liu",
+          "Bingran Wang",
+          "Zhixin Zhang",
+          "Wanglong Xiao"
+        ],
+        "pub_date": "2026-Dec-10",
+        "doi": "10.1016/j.jhep.2026.11.035",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43166713/",
+        "journal_canonical": "Journal of Hepatology"
+      },
+      "score": {
+        "relevance_score": 3,
+        "topic_match": "없음",
+        "summary_kr": "본 연구는 간이식 후 T세포 매개 거부반응(TCMR)에서 sTREM2의 임상적 역할을 규명했습니다. 소아 및 성인 간이식 수혜자의 혈장 sTREM2를 측정하고, 단일세포 RNA 시퀀싱, 마우스 간이식 모델, 면역학적 분석을 통해 sTREM2가 대식세포에서 유래하여 RalA-ERK-MAPK 신호를 통해 CD4+ T세포 활성화를 증폭함을 밝혔습니다. sTREM2 타겟 항체(4D9)는 거부반응을 감소시켜 치료 표적으로서의 가능성을 제시했습니다.",
+        "key_points": [
+          "간이식 거부반응 진단 바이오마커로서 순환 sTREM2의 임상적 가치",
+          "대식세포-sTREM2-RalA-T세포 경로를 통한 선천-적응 면역 상호작용",
+          "TREM2 타겟 항체를 이용한 맞춤형 면역 조절 치료 전략"
+        ],
+        "reason": "간이식 거부반응이라는 매우 특정한 질환 영역으로, 연구실의 만성대사질환(당뇨/심혈관/MASLD/CKD), GDM-T2D 전환, 약물반응 예측 과제와 직접적 관련성이 없습니다."
+      },
+      "project": "MFDS",
+      "subtopic": "오믹스 × 약물반응"
+    },
+    {
+      "article": {
+        "pmid": "43167340",
+        "title": "Deep learning from retinal images for prediction of biomarker-informed obesity subtypes associated with cardiometabolic risk.",
+        "abstract": "Individuals with similar body mass index (BMI) often exhibit different cardiometabolic risk profiles, yet current approaches require multiple circulating biomarkers, limiting scalability. Here, we develop ROSA (Retinal-based Obesity Subtyping Algorithm), a deep learning framework that uses knowledge distillation to transfer multimodal cardiometabolic knowledge, derived from latent profile analysis of circulating biomarkers and retinal foundation model features, into a model requiring only a single fundus image. Applied to 63,693 participants across the UK Biobank (UKB; n = 37,137) and the Beijing Health Management Cohort external validation cohort (BHMC-EV; n = 26,556), ROSA classifies participants into three obesity subtypes identified by the multimodal latent profile analysis: baseline concordant, discordant inflammatory, and discordant hyperglycaemic. In the independent external BHMC-EV cohort, ROSA achieved a macro-averaged AUROC of 0.66 (95% CI: 0.64-0.67) and macro-averaged sensitivity of 0.45; class-specific external sensitivity and PPV were 0.84 and 0.87 for BC, 0.02 and 0.73 for DIS, and 0.51 and 0.34 for DHG, respectively. Performance in UKB-CHV was higher, with a macro-averaged AUROC of 0.80 (0.79-0.82) and sensitivity of 0.59. Over 13 years of follow-up in UKB-CHV, the hyperglycaemic subtype was associated with increased type 2 diabetes risk (HR 4.72, 95% CI: 3.70-6.02), consistent with its defining glycaemic profile, and accelerated progression to first cardiometabolic disease (HR 3.21, 2.53-4.06). Multi-omics analyses spanning the phenome, metabolome, proteome, and genome identified distinct biological associations with each subtype. ROSA demonstrates that retinal imaging can capture part of the cardiometabolic heterogeneity within obesity, while its limited sensitivity indicates that further calibration and validation are needed before clinical deployment.",
+        "journal": "NPJ digital medicine",
+        "authors": [
+          "Runhuang Yang",
+          "Haotian Liu",
+          "Siqi Yu",
+          "Xiangtong Liu",
+          "Lixin Tao",
+          "Xia Li"
+        ],
+        "pub_date": "2026-Sep-01",
+        "doi": "10.1038/s41746-026-03174-4",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43167340/",
+        "journal_canonical": "npj Digital Medicine"
+      },
+      "score": {
+        "relevance_score": 7,
+        "topic_match": "MFDS",
+        "summary_kr": "본 연구는 망막 이미지와 딥러닝을 활용하여 심대사질환 위험도와 연관된 비만 하위유형을 예측하는 ROSA 알고리즘을 개발했습니다. UK Biobank(37,137명)와 Beijing Health Management Cohort(26,556명)의 대규모 코호트에서 순환 바이오마커의 잠재프로파일분석과 망막 기초모델 특성으로부터 얻은 다중양식 심대사 지식을 단일 안저이미지로 압축하였습니다. 13년 추적관찰 결과, 고혈당 하위유형은 제2형 당뇨병 위험도 4.72배, 첫 심대사질환 진행 위험도 3.21배 증가를 보였으며, 페놈/대사체/단백질체/게놈 다중오믹스 분석으로 각 하위유형과의 생물학적 연관성을 규명했습니다.",
+        "key_points": [
+          "다중오믹스(phenome·metabolome·proteome·genome) 통합 분석으로 비만 하위유형의 생물학적 이질성 규명",
+          "대규모 코호트(UK Biobank, Beijing cohort) 데이터와 13년 종단추적으로 T2D 및 심대사질환 위험도 예측",
+          "지식 증류(knowledge distillation)를 통한 복잡한 바이오마커 정보의 단순 망막이미지 모달리티로의 임상 번역"
+        ],
+        "reason": "만성질환(제2형 당뇨, 심혈관질환) 예측, 다중오믹스 통합, 대규모 코호트/바이오뱅크 활용, 정밀의료 적용 등 MFDS 핵심 키워드가 다수 일치하나, GDM 및 임신성당뇨와는 직접 관련 없고 망막영상이라는 특수 모달리티가 우리 연구실의 주요 데이터 모식(EHR/RWD)과는 다소 거리가 있음."
+      },
+      "project": "MFDS",
+      "subtopic": "Multi-omics × 만성질환"
+    },
+    {
+      "article": {
+        "pmid": "43167429",
+        "title": "Continuous glucose monitoring for the early detection of gestational diabetes, large-for-gestational-age birthweight and hypertensive disorders of pregnancy in a UK population.",
+        "abstract": "AIMS/HYPOTHESIS: The aim of this work was to evaluate the utility of continuous glucose monitoring (CGM) for detecting early pregnancy dysglycaemia and its relationship to subsequent gestational diabetes mellitus (GDM), large-for-gestational-age birthweight (LGA) and hypertensive disorders of pregnancy (HDP). METHODS: In this UK, prospective, cohort study, 395 pregnant women with risk factors for GDM underwent 14 days of masked CGM (FreeStyle Libre Pro) at five timepoints (12±2, 20±2, 28±2 and 36±2 weeks' gestation, and in the first 2 weeks postpartum). CGM metrics were calculated at each visit and associations with GDM, LGA and HDP were assessed. RESULTS: Fifty-one (13%) of participants developed GDM, 10% LGA and 9% HDP. At ~12 weeks' gestation, women who later developed GDM already had significantly higher mean glucose (5.3±0.8 vs 4.8±0.7 mmol/l, p<0.001), less time in range 3.5-7.8 mmol/l (63-140 mg/dl, median 93% vs 96%, p=0.03) and less time in tight range 3.5-6.7 mmol/l (63-120 mg/dl, median 85% vs 91%, p<0.001). First-trimester CGM metrics predicted GDM with an area under the receiver operating characteristic curve of 0.77 and performed similarly to 75 g OGTT at ~28 weeks in predicting LGA and HDP. Postnatally, women who had GDM had significantly less time in tight range (median 93% vs 96%, p<0.001), and more time >7.8 mmol/l (>140 mg/dl, median 0.4% vs 0.1%, p=0.003). CONCLUSIONS/INTERPRETATION: CGM detects dysglycaemia before clinical diagnosis of GDM by conventional ~28week OGTT (UK NICE criteria) and this remains postnatally. TRIAL REGISTRATION: isrctn.com registration no. 15706303.",
+        "journal": "Diabetologia",
+        "authors": [
+          "Eleanor M Scott",
+          "Zoey Li",
+          "Peter Calhoun",
+          "Tanja K Kleinhappel",
+          "Karen Forbes",
+          "Jenny Myers"
+        ],
+        "pub_date": "2026-Dec-10",
+        "doi": "10.1007/s00125-026-06945-6",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43167429/",
+        "journal_canonical": "Diabetologia"
+      },
+      "score": {
+        "relevance_score": 9,
+        "topic_match": "GDM",
+        "summary_kr": "본 연구는 임신성당뇨(GDM) 고위험군 395명을 대상으로 임신 12주부터 출산 후 2주까지 연속혈당측정(CGM)을 5회 시점에서 수행한 전향적 코호트 연구이다. 임신 12주의 CGM 지표가 GDM 발생을 예측하는 성능이 우수했으며(AUROC 0.77), 대규모당부하검사(OGTT) 28주 검사보다 조기에 혈당이상을 감지하여 LGA, 임신성고혈압 예측도 유사하게 수행했다. GDM 발생군은 임신 중 및 산후에도 지속적으로 높은 혈당 프로필을 보였다.",
+        "key_points": [
+          "CGM이 임상적 GDM 진단(28주 OGTT)보다 조기에 임신성 혈당이상 감지 가능",
+          "임신 초기(12주) CGM 지표가 GDM, LGA, 임신성고혈압 예측의 독립적 가치 입증",
+          "GDM→산후 지속적 혈당 이상 프로필로 T2D 전환 위험군 추적 가능성 시사"
+        ],
+        "reason": "GDM 조기 진단/예측, CGM 데이터, 코호트 연구, 그리고 임신성당뇨의 산후 추적이라는 우리 연구실 GDM 프로젝트의 핵심 요소를 모두 포함하고 있으며, 향후 T2D 전환 예측에도 직결될 수 있는 종단 데이터 기반의 연구임."
+      },
+      "project": "GDM",
+      "subtopic": "GDM → T2D 전환"
+    }
+  ]
+}
