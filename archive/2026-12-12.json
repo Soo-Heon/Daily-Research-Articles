@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-12",
+  "days_back": 1,
+  "threshold": 6,
+  "queries_run": 10,
+  "articles_found": 3,
+  "articles_scored": 3,
+  "articles_above_threshold": 2,
+  "results": [
+    {
+      "article": {
+        "pmid": "43173206",
+        "title": "Phosphoproteome modifications and cortical circuit dysfunction are linked to the early-stage progression of alpha-synuclein aggregation.",
+        "abstract": "Cortical dysfunction is increasingly recognized as a major contributor to non-motor symptoms of Parkinson's disease (PD) and related synucleinopathies. Although preclinical PD models show functional alterations in cortical circuits, the underlying molecular mechanisms remain unclear. Here, we present results from a multi-omics study of tissue-level changes in the cortex of rats and mice treated with alpha-synuclein (aSyn) seeds. Our data reveal significant phosphoproteomic changes, but not global proteomic or lipidomic changes, in rat sensorimotor cortex 3 months after intrastriatal injection of aSyn preformed fibrils (PFFs). Gene ontology analysis highlights pathways related to synaptic transmission and cytoskeletal organization. Similar phosphoproteomic perturbations are evident in the sensorimotor cortex of mice injected intrastriatally or intracortically with aSyn PFFs. Functional analyses demonstrate increased neuronal firing rates and enhanced spike-spike coherence, indicating cortical circuit dysfunction. Bioinformatics analysis implicates several kinases, including casein kinase 2 and protein kinase A. Enrichment of MAPK (ERK) phosphosites associated with ERK activation indicates engagement of the ERK signaling cascade, further supported by our identification of pERK1/2-positive granulovacuolar body-like structures in aggregate-bearing neurons. Collectively, these findings highlight phosphorylation-mediated signaling pathways as important components of the cortical response to aSyn pathology spread.",
+        "journal": "Nature communications",
+        "authors": [
+          "Sayan Dutta",
+          "Jennifer A Hensel",
+          "Alicia N Scott",
+          "Rodrigo Mohallem",
+          "Leigh-Ana M Rossitto",
+          "Hammad F Khan"
+        ],
+        "pub_date": "2026-Dec-11",
+        "doi": "10.1038/s41467-026-78663-x",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43173206/",
+        "journal_canonical": "Nature Communications"
+      },
+      "score": {
+        "relevance_score": 3,
+        "topic_match": "없음",
+        "summary_kr": "본 연구는 알파-시누클레인(aSyn) 응집과 관련된 파킨슨병의 초기 진행 단계에서 대뇌피질 기능 장애의 분자적 메커니즘을 규명하기 위해 다중오믹스 분석을 수행했습니다. 쥐와 마우스의 감각운동피질에서 포스포프로테오믹 변화를 중심으로 시냅스 전달 및 세포골격 조직 관련 경로의 활성화를 확인했으며, ERK 신호전달 경로 활성화와 신경세포 발화율 증가를 통해 회로 기능 장애를 입증했습니다. 이는 인산화 매개 신호 경로가 aSyn 병리 전파에 대한 대뇌피질 반응의 핵심 요소임을 시사합니다.",
+        "key_points": [
+          "다중오믹스(포스포프로테오믹, 프로테오믹, 리피도믹) 통합 분석 수행",
+          "파킨슨병 모델에서 인산화 단백질의 선택적 변화 규명 (글로벌 프로테오믹 변화는 없음)",
+          "ERK/MAPK 신호전달 경로 활성화와 신경회로 기능 장애 연관성 규명"
+        ],
+        "reason": "다중오믹스 방법론은 부합하나, 대상 질환이 파킨슨병(신경퇴행성질환)으로 연구실 과제의 핵심 대상인 만성대사질환(당뇨, 심혈관질환, MASLD, CKD)과 무관하며, 약물반응/EHR/코호트 등 임상응용 측면과도 거리가 있어 관련성이 낮습니다."
+      },
+      "project": "MFDS",
+      "subtopic": "Multi-omics × 만성질환"
+    },
+    {
+      "article": {
+        "pmid": "43167340",
+        "title": "Deep learning from retinal images for prediction of biomarker-informed obesity subtypes associated with cardiometabolic risk.",
+        "abstract": "Individuals with similar body mass index (BMI) often exhibit different cardiometabolic risk profiles, yet current approaches require multiple circulating biomarkers, limiting scalability. Here, we develop ROSA (Retinal-based Obesity Subtyping Algorithm), a deep learning framework that uses knowledge distillation to transfer multimodal cardiometabolic knowledge, derived from latent profile analysis of circulating biomarkers and retinal foundation model features, into a model requiring only a single fundus image. Applied to 63,693 participants across the UK Biobank (UKB; n = 37,137) and the Beijing Health Management Cohort external validation cohort (BHMC-EV; n = 26,556), ROSA classifies participants into three obesity subtypes identified by the multimodal latent profile analysis: baseline concordant, discordant inflammatory, and discordant hyperglycaemic. In the independent external BHMC-EV cohort, ROSA achieved a macro-averaged AUROC of 0.66 (95% CI: 0.64-0.67) and macro-averaged sensitivity of 0.45; class-specific external sensitivity and PPV were 0.84 and 0.87 for BC, 0.02 and 0.73 for DIS, and 0.51 and 0.34 for DHG, respectively. Performance in UKB-CHV was higher, with a macro-averaged AUROC of 0.80 (0.79-0.82) and sensitivity of 0.59. Over 13 years of follow-up in UKB-CHV, the hyperglycaemic subtype was associated with increased type 2 diabetes risk (HR 4.72, 95% CI: 3.70-6.02), consistent with its defining glycaemic profile, and accelerated progression to first cardiometabolic disease (HR 3.21, 2.53-4.06). Multi-omics analyses spanning the phenome, metabolome, proteome, and genome identified distinct biological associations with each subtype. ROSA demonstrates that retinal imaging can capture part of the cardiometabolic heterogeneity within obesity, while its limited sensitivity indicates that further calibration and validation are needed before clinical deployment.",
+        "journal": "NPJ digital medicine",
+        "authors": [
+          "Runhuang Yang",
+          "Haotian Liu",
+          "Siqi Yu",
+          "Xiangtong Liu",
+          "Lixin Tao",
+          "Xia Li"
+        ],
+        "pub_date": "2026-Sep-01",
+        "doi": "10.1038/s41746-026-03174-4",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43167340/",
+        "journal_canonical": "npj Digital Medicine"
+      },
+      "score": {
+        "relevance_score": 7,
+        "topic_match": "MFDS",
+        "summary_kr": "본 연구는 망막 이미지와 딥러닝을 활용하여 심대사질환 위험도와 연관된 비만 아형을 예측하는 ROSA 알고리즘을 개발했습니다. 영국 바이오뱅크(37,137명) 및 베이징 코호트(26,556명)의 대규모 데이터에서 순환 바이오마커와 망막 영상의 다중양식 정보를 지식 증류로 통합하여 3가지 비만 아형(기저선 일치형, 염증성 불일치형, 고혈당성 불일치형)으로 분류했습니다. 고혈당성 아형은 13년 추적관찰 중 제2형 당뇨 발생 위험이 4.72배 높았으며, 페노메, 대사체, 단백질체, 게놈을 포함한 다중오믹스 분석으로 각 아형별 고유의 생물학적 특성을 규명했습니다.",
+        "key_points": [
+          "다중오믹스(phenome, metabolome, proteome, genome) 통합 분석으로 심대사질환 아형 특성화",
+          "대규모 코호트 기반 임상 검증(UK Biobank + 외부 검증 코호트) 및 13년 추적관찰을 통한 T2D 위험도 예측",
+          "망막 영상 기반 딥러닝 모델로 단일 검사만으로 복수 바이오마커 정보 압축 (지식 증류 기법 적용)"
+        ],
+        "reason": "만성대사질환(당뇨, 심혈관질환), 다중오믹스 통합, 대규모 코호트/바이오뱅크, 정밀의료적 아형 분류 등 MFDS 핵심 키워드를 충족하나, GDM/임신성당뇨와 직접 관련 없고 망막 영상이라는 제한된 데이터 양식만 사용하여 완전한 일치도는 중상 수준."
+      },
+      "project": "MFDS",
+      "subtopic": "Multi-omics × 만성질환"
+    },
+    {
+      "article": {
+        "pmid": "43167429",
+        "title": "Continuous glucose monitoring for the early detection of gestational diabetes, large-for-gestational-age birthweight and hypertensive disorders of pregnancy in a UK population.",
+        "abstract": "AIMS/HYPOTHESIS: The aim of this work was to evaluate the utility of continuous glucose monitoring (CGM) for detecting early pregnancy dysglycaemia and its relationship to subsequent gestational diabetes mellitus (GDM), large-for-gestational-age birthweight (LGA) and hypertensive disorders of pregnancy (HDP). METHODS: In this UK, prospective, cohort study, 395 pregnant women with risk factors for GDM underwent 14 days of masked CGM (FreeStyle Libre Pro) at five timepoints (12±2, 20±2, 28±2 and 36±2 weeks' gestation, and in the first 2 weeks postpartum). CGM metrics were calculated at each visit and associations with GDM, LGA and HDP were assessed. RESULTS: Fifty-one (13%) of participants developed GDM, 10% LGA and 9% HDP. At ~12 weeks' gestation, women who later developed GDM already had significantly higher mean glucose (5.3±0.8 vs 4.8±0.7 mmol/l, p<0.001), less time in range 3.5-7.8 mmol/l (63-140 mg/dl, median 93% vs 96%, p=0.03) and less time in tight range 3.5-6.7 mmol/l (63-120 mg/dl, median 85% vs 91%, p<0.001). First-trimester CGM metrics predicted GDM with an area under the receiver operating characteristic curve of 0.77 and performed similarly to 75 g OGTT at ~28 weeks in predicting LGA and HDP. Postnatally, women who had GDM had significantly less time in tight range (median 93% vs 96%, p<0.001), and more time >7.8 mmol/l (>140 mg/dl, median 0.4% vs 0.1%, p=0.003). CONCLUSIONS/INTERPRETATION: CGM detects dysglycaemia before clinical diagnosis of GDM by conventional ~28week OGTT (UK NICE criteria) and this remains postnatally. TRIAL REGISTRATION: isrctn.com registration no. 15706303.",
+        "journal": "Diabetologia",
+        "authors": [
+          "Eleanor M Scott",
+          "Zoey Li",
+          "Peter Calhoun",
+          "Tanja K Kleinhappel",
+          "Karen Forbes",
+          "Jenny Myers"
+        ],
+        "pub_date": "2026-Dec-10",
+        "doi": "10.1007/s00125-026-06945-6",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43167429/",
+        "journal_canonical": "Diabetologia"
+      },
+      "score": {
+        "relevance_score": 9,
+        "topic_match": "GDM",
+        "summary_kr": "UK 인구에서 임신성당뇨(GDM) 고위험 임산부 395명을 대상으로 임신 12, 20, 28, 36주와 산후 2주에 지속혈당측정(CGM)을 수행한 전향적 코호트 연구이다. 임신 초기(12주)의 CGM 지표가 나중의 GDM 발생을 예측할 수 있었으며(AUROC 0.77), GDM 발생자들은 혈당이 더 높고 목표 범위 내 시간이 더 적었다. CGM은 기존의 28주 OGTT보다 먼저 임신 중 혈당이상을 감지할 수 있으며, 이러한 패턴이 산후에도 지속되었다.",
+        "key_points": [
+          "CGM으로 임신 초기(12주)에 나중의 GDM 발생을 조기 예측 가능 (AUROC 0.77)",
+          "GDM 발생 임산부는 임신 초기부터 평균 혈당 상승 및 혈당 범위 내 시간 감소",
+          "GDM 뿐 아니라 대아(LGA)와 임신성고혈압(HDP) 발생도 CGM 메트릭으로 예측 가능",
+          "산후기에도 GDM 과거력자의 혈당이상 패턴 지속 (T2D 전환 경로 시사)"
+        ],
+        "reason": "GDM→T2D 전환 과제의 핵심인 GDM 조기 진단(CGM)과 산후 혈당 추적이 직접 다루어졌으며, 대규모 전향적 코호트, CGM 기반 다중 시점 측정, GDM 발생 예측이라는 세 가지 핵심 요소가 모두 부합함."
+      },
+      "project": "GDM",
+      "subtopic": "GDM → T2D 전환"
+    }
+  ]
+}
