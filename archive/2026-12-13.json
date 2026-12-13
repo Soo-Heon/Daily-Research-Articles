@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-13",
+  "days_back": 1,
+  "threshold": 6,
+  "queries_run": 10,
+  "articles_found": 1,
+  "articles_scored": 1,
+  "articles_above_threshold": 0,
+  "results": [
+    {
+      "article": {
+        "pmid": "43173206",
+        "title": "Phosphoproteome modifications and cortical circuit dysfunction are linked to the early-stage progression of alpha-synuclein aggregation.",
+        "abstract": "Cortical dysfunction is increasingly recognized as a major contributor to non-motor symptoms of Parkinson's disease (PD) and related synucleinopathies. Although preclinical PD models show functional alterations in cortical circuits, the underlying molecular mechanisms remain unclear. Here, we present results from a multi-omics study of tissue-level changes in the cortex of rats and mice treated with alpha-synuclein (aSyn) seeds. Our data reveal significant phosphoproteomic changes, but not global proteomic or lipidomic changes, in rat sensorimotor cortex 3 months after intrastriatal injection of aSyn preformed fibrils (PFFs). Gene ontology analysis highlights pathways related to synaptic transmission and cytoskeletal organization. Similar phosphoproteomic perturbations are evident in the sensorimotor cortex of mice injected intrastriatally or intracortically with aSyn PFFs. Functional analyses demonstrate increased neuronal firing rates and enhanced spike-spike coherence, indicating cortical circuit dysfunction. Bioinformatics analysis implicates several kinases, including casein kinase 2 and protein kinase A. Enrichment of MAPK (ERK) phosphosites associated with ERK activation indicates engagement of the ERK signaling cascade, further supported by our identification of pERK1/2-positive granulovacuolar body-like structures in aggregate-bearing neurons. Collectively, these findings highlight phosphorylation-mediated signaling pathways as important components of the cortical response to aSyn pathology spread.",
+        "journal": "Nature communications",
+        "authors": [
+          "Sayan Dutta",
+          "Jennifer A Hensel",
+          "Alicia N Scott",
+          "Rodrigo Mohallem",
+          "Leigh-Ana M Rossitto",
+          "Hammad F Khan"
+        ],
+        "pub_date": "2026-Dec-11",
+        "doi": "10.1038/s41467-026-78663-x",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43173206/",
+        "journal_canonical": "Nature Communications"
+      },
+      "score": {
+        "relevance_score": 3,
+        "topic_match": "없음",
+        "summary_kr": "본 연구는 알파-시누클레인(aSyn) 응집이 파킨슨병 초기 진행에 미치는 영향을 규명하기 위해 쥐와 마우스 대뇌피질에서 다중오믹스 분석을 수행했습니다. 포스포프로테오믹스, 프로테오믹스, 리피도믹스 데이터를 통해 주로 인산화 단백질의 변화를 발견했으며, 시냅스 전달 및 세포골격 조직 관련 경로의 활성화를 확인했습니다. ERK 신호전달 캐스케이드 활성화와 신경세포 발화율 증가 등 피질 회로 기능장애를 구명했습니다.",
+        "key_points": [
+          "다중오믹스(phosphoproteomics, proteomics, lipidomics) 통합 분석 수행",
+          "파킨슨병 관련 신경퇴행성질환(신경병리학) 중심 연구",
+          "동물 모델(쥐, 마우스) 기반 조직 수준 분자 메커니즘 규명"
+        ],
+        "reason": "다중오믹스 방법론은 부합하나, 연구 대상이 파킨슨병 등 신경퇴행성질환이고 동물 모델 중심이며, 우리 과제의 핵심 대상인 만성대사질환(당뇨, 심혈관질환, MASLD, CKD), 임신성당뇨, 임상 코호트/EHR 데이터와 직접 관련성이 없음."
+      },
+      "project": "MFDS",
+      "subtopic": "Multi-omics × 만성질환"
+    }
+  ]
+}
