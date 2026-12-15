@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-15",
+  "days_back": 1,
+  "threshold": 6,
+  "queries_run": 10,
+  "articles_found": 2,
+  "articles_scored": 2,
+  "articles_above_threshold": 1,
+  "results": [
+    {
+      "article": {
+        "pmid": "43186940",
+        "title": "A case series of drug-induced liver injury following recent use of grey-market peptides containing retatrutide in Victoria, Australia.",
+        "abstract": "",
+        "journal": "Journal of hepatology",
+        "authors": [
+          "Sarah Lucas",
+          "Sophia Ling",
+          "Zina Valaydon",
+          "Marie Sinclair"
+        ],
+        "pub_date": "2026-Dec-14",
+        "doi": "10.1016/j.jhep.2026.12.005",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43186940/",
+        "journal_canonical": "Journal of Hepatology"
+      },
+      "score": {
+        "relevance_score": 0,
+        "topic_match": "없음",
+        "summary_kr": "초록 없음 — 평가 불가",
+        "key_points": [],
+        "reason": "abstract 비어있음"
+      },
+      "project": "MFDS",
+      "subtopic": "오믹스 × 약물반응"
+    },
+    {
+      "article": {
+        "pmid": "43189028",
+        "title": "Polygenic risk scores for cardiovascular disease: towards precision medicine.",
+        "abstract": "Most major cardiovascular diseases (CVDs), including coronary artery disease, atrial fibrillation, heart failure, stroke, aortic disease, and the cardiomyopathies, have a substantial inherited component, yet clinical cardiovascular genetics has historically focused on rare, high-penetrance variants underlying monogenic conditions. For most individuals, inherited susceptibility is instead largely polygenic. Polygenic risk scores (PRS), which aggregate the effects of common genetic variants into a single quantitative metric of inherited disease susceptibility, have emerged as a candidate tool to refine cardiovascular risk stratification. This review, cognizant of the 2025 European Society of Cardiology and 2022 American Heart Association PRS consensus statements, synthesizes existing evidence and incorporates new data addressing PRS performance across the spectrum of CVD. Furthermore, this review examines topics previously unexamined, such as the integration of polygenic modulation of monogenic variant penetrance, and cascade screening implications. The review also addresses the role of PRS-augmented population screening, PRS stratified treatment response, PRS-guided trial enrichment, and fullstack patient molecular profiling with PRS and multi-omic integration. Implementation barriers around ancestry transferability, individual-level score variability across PRS, communication with patients and clinicians, and the heterogeneous legislative landscape governing genetic discrimination are also addressed. The 2026 multi-society dyslipidaemia guidelines' recognition of CAD-PRS as a risk-enhancing factor acknowledges clinical validity and trials have begun to evaluate clinical utility. This review provides a framework for integrating polygenic information into contemporary cardiovascular practice and outlines the prospective evidence still required to support broader adoption.",
+        "journal": "European heart journal",
+        "authors": [
+          "Jack W O'Sullivan",
+          "Ramzi Dudum",
+          "Euan A Ashley",
+          "Michael Inouye"
+        ],
+        "pub_date": "2026-Dec-15",
+        "doi": "10.1093/eurheartj/ehag1000",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43189028/",
+        "journal_canonical": "European Heart Journal"
+      },
+      "score": {
+        "relevance_score": 7,
+        "topic_match": "MFDS",
+        "summary_kr": "본 논문은 심혈관질환(CAD, 심방세동, 심부전, 뇌졸중 등)의 유전적 소인을 평가하는 다유전자위험점수(PRS)를 정밀의료에 적용하는 방법을 종합적으로 검토했다. PRS와 다중오믹스 통합, 모노제닉 변이의 침투도 조절, 환자층화 맞춤형 치료반응 예측, 임상 시험 enrichment 등을 다루었다. 조상 간 전이성, 개인 간 점수 변동성, 환자-임상의 소통, 유전자 차별 규제 등 임상 구현의 장벽을 분석하고, 2026 다학제 이상지질혈증 가이드라인에서 CAD-PRS를 위험인자로 인정한 임상적 근거를 제시했다.",
+        "key_points": [
+          "다중오믹스 통합을 통한 PRS 기반 정밀의료 프레임워크 제시",
+          "심혈관질환 위험 층화 및 맞춤형 치료반응 예측 (PRS-stratified treatment response)",
+          "조상 간 전이성, 개인 간 변동성 등 임상 구현 장벽 분석"
+        ],
+        "reason": "심혈관질환 예측, 정밀의료, 다중오믹스 통합, 약물반응 예측(치료 층화) 등 MFDS 핵심 키워드 다수 일치하며, 만성대사질환 범주의 주요 질환인 심혈관질환을 대상으로 하지만, 약물유해반응(ADR) 명시, EHR/RWD 활용, 코호트 기반 검증이 부재하여 완전 일치는 아님."
+      },
+      "project": "MFDS",
+      "subtopic": "오믹스 × 약물반응"
+    }
+  ]
+}
