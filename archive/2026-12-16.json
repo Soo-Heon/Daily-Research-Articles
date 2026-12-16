@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-16",
+  "days_back": 1,
+  "threshold": 6,
+  "queries_run": 10,
+  "articles_found": 2,
+  "articles_scored": 2,
+  "articles_above_threshold": 1,
+  "results": [
+    {
+      "article": {
+        "pmid": "43189028",
+        "title": "Polygenic risk scores for cardiovascular disease: towards precision medicine.",
+        "abstract": "Most major cardiovascular diseases (CVDs), including coronary artery disease, atrial fibrillation, heart failure, stroke, aortic disease, and the cardiomyopathies, have a substantial inherited component, yet clinical cardiovascular genetics has historically focused on rare, high-penetrance variants underlying monogenic conditions. For most individuals, inherited susceptibility is instead largely polygenic. Polygenic risk scores (PRS), which aggregate the effects of common genetic variants into a single quantitative metric of inherited disease susceptibility, have emerged as a candidate tool to refine cardiovascular risk stratification. This review, cognizant of the 2025 European Society of Cardiology and 2022 American Heart Association PRS consensus statements, synthesizes existing evidence and incorporates new data addressing PRS performance across the spectrum of CVD. Furthermore, this review examines topics previously unexamined, such as the integration of polygenic modulation of monogenic variant penetrance, and cascade screening implications. The review also addresses the role of PRS-augmented population screening, PRS stratified treatment response, PRS-guided trial enrichment, and fullstack patient molecular profiling with PRS and multi-omic integration. Implementation barriers around ancestry transferability, individual-level score variability across PRS, communication with patients and clinicians, and the heterogeneous legislative landscape governing genetic discrimination are also addressed. The 2026 multi-society dyslipidaemia guidelines' recognition of CAD-PRS as a risk-enhancing factor acknowledges clinical validity and trials have begun to evaluate clinical utility. This review provides a framework for integrating polygenic information into contemporary cardiovascular practice and outlines the prospective evidence still required to support broader adoption.",
+        "journal": "European heart journal",
+        "authors": [
+          "Jack W O'Sullivan",
+          "Ramzi Dudum",
+          "Euan A Ashley",
+          "Michael Inouye"
+        ],
+        "pub_date": "2026-Dec-15",
+        "doi": "10.1093/eurheartj/ehag1000",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43189028/",
+        "journal_canonical": "European Heart Journal"
+      },
+      "score": {
+        "relevance_score": 7,
+        "topic_match": "MFDS",
+        "summary_kr": "본 논문은 심혈관질환(CAD, 심부전, 뇌졸중 등)의 유전적 위험도를 평가하기 위해 다중 공통 유전변이를 집계한 다유전자위험점수(PRS)를 정밀의료에 활용하는 방법을 종합 검토했다. PRS와 다중오믹스 통합 프로파일링, 약물반응 층화 치료, 임상 시험 풍부화 등의 임상 적용 가능성을 다루었다. 조상 집단 간 전이성, 개별 점수 변동성, 환자-임상의 소통, 유전자 차별 관련 법적 장벽 등 구현 현안을 제시했다.",
+        "key_points": [
+          "심혈관질환의 다유전자위험점수(PRS) 개발과 임상 적용 프레임워크 제시",
+          "PRS와 다중오믹스(multi-omic) 통합 분석을 통한 풀스택 환자 프로파일링 논의",
+          "PRS 기반 약물반응 층화 치료 및 위험도 층화 선별의 임상적 타당성과 유용성 평가"
+        ],
+        "reason": "심혈관질환 정밀의료, 다중오믹스 통합, 약물반응 예측, 위험도 층화라는 MFDS 핵심 키워드를 모두 포함하면서도 임신성당뇨(GDM)나 제2형 당뇨 특이적 내용은 없어 7점으로 평가."
+      },
+      "project": "MFDS",
+      "subtopic": "오믹스 × 약물반응"
+    },
+    {
+      "article": {
+        "pmid": "43193317",
+        "title": "Multimodal fusion-based deep learning model for predicting the response to immunotherapy combined with chemotherapy in cancer.",
+        "abstract": "BACKGROUND: Immunotherapy combined with chemotherapy (ICC) has emerged as a promising therapeutic strategy for cancer treatment. Nevertheless, accurately predicting patient response to ICC remains a substantial clinical challenge. OBJECTIVE: To develop and validate an interpretable multimodal deep learning framework that integrates histopathology and proteomics for predicting ICC response. DESIGN: We developed multimodal analysis for guiding immunotherapy combined with chemotherapy (MAGIC), an interpretable multimodal deep learning framework that integrates histopathology images and quantitative proteomics to predict treatment response to ICC. The model was constructed on an internal cohort of 268 patients with oesophageal squamous cell carcinoma (1702 whole-slide images (WSIs)) and internally evaluated via fivefold cross-validation. Independent validation was conducted successively on a multicentre pooled external cohort (61 patients and 338 WSIs) and a prospective cohort (46 patients and 180 WSIs). Furthermore, multiscale interpretability analysis identified key histological and proteomic features associated with treatment response through attention-based spatial mapping and integrated gradients. RESULTS: In the internal cross-validation, MAGIC achieved a mean area under the receiver operating characteristic curve (AUC) of 0.838 and consistently outperformed all ablation variants with AUC improvements ranging from 7.1% to 23.7%. In the independent external and prospective validation cohorts, MAGIC achieved AUCs of 0.806 and 0.785, respectively. Multiscale interpretability analysis revealed immune-activated histological and molecular signatures in responders, whereas non-responders exhibited heterogeneous phenotypes characterised by fibrosis, intratumoural heterogeneity and rewired proteomic networks. CONCLUSIONS: MAGIC highlights the translational potential of integrating histopathology and proteomics via an interpretable deep learning framework for improving ICC response prediction.",
+        "journal": "Gut",
+        "authors": [
+          "Shimei Qin",
+          "Jiaxin Yang",
+          "Yun Yu",
+          "Zhengqian Li",
+          "Guodong Zhang",
+          "Na Ding"
+        ],
+        "pub_date": "2026-Dec-15",
+        "doi": "10.1136/gutjnl-2026-339969",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43193317/",
+        "journal_canonical": "Gut"
+      },
+      "score": {
+        "relevance_score": 5,
+        "topic_match": "MFDS",
+        "summary_kr": "본 연구는 조직병리학 영상과 단백질체학을 통합하는 멀티모달 딥러닝 프레임워크(MAGIC)를 개발하여 면역항암제와 화학요법 병합치료(ICC)에 대한 환자의 반응을 예측하는 모델을 제시했습니다. 식도편평상피암 환자 268명의 조직슬라이드 영상 1,702장과 정량 단백질체 데이터를 활용하여 학습하였고, 내부 교차검증에서 AUC 0.838, 외부 검증에서 AUC 0.806-0.785의 성능을 보였습니다. 해석가능성 분석을 통해 반응자에서는 면역활성화 특징이, 비반응자에서는 섬유화와 종양내 이질성이 주요 특징임을 규명했습니다.",
+        "key_points": [
+          "조직병리 이미지와 단백질체학의 멀티모달 통합 분석으로 약물반응 예측",
+          "딥러닝 기반 해석가능한 프레임워크로 반응/비반응 환자의 생물학적 특징 규명",
+          "다중기관 외부 코호트를 통한 임상적 타당성 검증 (외부 및 전향적 코호트)"
+        ],
+        "reason": "다중오믹스(조직병리+단백질체) 통합과 약물반응 예측이라는 MFDS 핵심 주제와 일치하지만, 암 환경과 면역치료 중심이며 MFDS의 주요 질환 대상(당뇨/심혈관/MASLD/CKD/뇌졸중)과 직접 관련이 없어 부분 관련으로 평가됨."
+      },
+      "project": "MFDS",
+      "subtopic": "오믹스 × 약물반응"
+    }
+  ]
+}
