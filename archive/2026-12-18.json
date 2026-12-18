@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-18",
+  "days_back": 1,
+  "threshold": 6,
+  "queries_run": 10,
+  "articles_found": 1,
+  "articles_scored": 1,
+  "articles_above_threshold": 0,
+  "results": [
+    {
+      "article": {
+        "pmid": "43199521",
+        "title": "Large-scale genetics integrated with fine-mapping and single-cell analyses prioritizes effector genes and cellular contexts underlying glaucoma risk.",
+        "abstract": "Primary open-angle glaucoma (POAG) is the leading cause of irreversible blindness worldwide. Here we conducted a large-scale multitrait genome-wide association study of POAG involving approximately 3 million people (including 97,229 cases) and identified 495 loci (198 new). External evaluation in the 23andMe Research Institute (114,468 cases and 3,525,660 controls) showed that 412 (84.6%) reached statistical significance after Bonferroni correction (P < 0.0001). Integrating multiomics datasets with advanced fine-mapping approaches, we developed a glaucoma gene prioritization framework and identified 285 putative effector genes. Single-cell RNA sequencing analysis revealed cellular contexts including astrocytes, Müller glia, retinal pigment epithelial cells and retinal ganglion cells. Using newly generated single-cell RNA sequencing data in primary trabecular meshwork cells, we further prioritized trabecular-meshwork-cell-context putative effector genes, including ADAM15 and GAS7. Finally, drug repurposing analyses identified therapeutic target hypotheses for POAG. Together, these findings provide a more comprehensive genetic and molecular architecture for POAG, highlighting new effector genes and cellular contexts, and offering potential drug repurposing opportunities.",
+        "journal": "Nature genetics",
+        "authors": [
+          "Han Wang",
+          "Puya Gharahkhani",
+          "Alexander J Barnett",
+          "Yue Wan",
+          "Jue-Sheng Ong",
+          "Thomas Guinan"
+        ],
+        "pub_date": "2026-Dec-16",
+        "doi": "10.1038/s41588-026-02880-9",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43199521/",
+        "journal_canonical": "Nature Genetics"
+      },
+      "score": {
+        "relevance_score": 5,
+        "topic_match": "MFDS",
+        "summary_kr": "본 연구는 약 300만 명을 대상으로 한 대규모 다중형질 전장유전체연관분석(GWAS)을 통해 녹내장(POAG)의 495개 유전자좌를 발굴하고, 다중오믹스 데이터와 세밀한 미세지도화 접근법을 통합하여 285개의 효과 유전자를 우선순위화했다. 단일세포 RNA 시퀀싱 분석으로 망막신경절세포, 뮬러신경교세포 등 세포 맥락을 규명하고, 신규 생성된 소주(trabecular meshwork) 세포 단일세포 데이터를 활용하여 ADAM15, GAS7 등 치료 표적을 제시했다. 약물 재위치분석을 통해 녹내장의 잠재적 치료법을 제안했다.",
+        "key_points": [
+          "다중오믹스(GWAS + fine-mapping + scRNA-seq) 통합 분석",
+          "세포-맥락 특이적 효과 유전자 우선순위화 프레임워크 개발",
+          "약물 재위치분석을 통한 새로운 치료 표적 발굴"
+        ],
+        "reason": "다중오믹스 통합과 정밀의료 측면에서 MFDS 과제의 방법론과 부분 일치하나, 녹내장은 우리 연구실의 타겟 만성질환(당뇨/심혈관/MASLD/CKD/뇌졸중)에 해당하지 않고, 약물반응/약물유해반응 예측이나 EHR/RWD 연계가 없어 직접 관련성이 제한적이다."
+      },
+      "project": "MFDS",
+      "subtopic": "Multi-omics × 만성질환"
+    }
+  ]
+}
