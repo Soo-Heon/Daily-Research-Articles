@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-22",
+  "days_back": 1,
+  "threshold": 6,
+  "queries_run": 10,
+  "articles_found": 1,
+  "articles_scored": 1,
+  "articles_above_threshold": 0,
+  "results": [
+    {
+      "article": {
+        "pmid": "43218635",
+        "title": "Deep learning combined habitat radiomics analysis of central lymph node metastasis in papillary thyroid carcinoma.",
+        "abstract": "Accurate preoperative assessment of central lymph node metastasis (CLNM) in papillary thyroid carcinoma (PTC) remains challenging. This retrospective study was registered at ClinicalTrials.gov (NCT06725628) on December 9, 2024. A total of 934 patients with confirmed PTC who underwent cervical central lymph node dissection between January 2023 and December 2024 were included. Radiomics features were extracted and selected. Deep learning models were trained and used for automatic segmentation and classification. We developed and validated a Thy-CLNM Fusion model, which achieved an AUC of 0.862, with a sensitivity of 78.9% and a specificity of 79.3% in the validation cohort. We compared the proposed model with other models that also predict CLNM, and the results demonstrated competitive performance compared with previously reported models. Histopathological slides from 231 patients were retrospectively reviewed to provide pathological interpretability. In the CLNM low-risk group, model activation predominantly localized to hyperechoic Habitat I regions, corresponding pathologically to fibrous hyperplasia and active lymphocyte-tumor cell interactions. In the CLNM high-risk group, model attention showed dominant localization in hypoechoic Habitat II regions, which were associated with nuclear atypia, poor differentiation, reduced intercellular adhesion, and vascular invasion. The proposed model offers an additional preoperative decision-support option for CLNM risk assessment in PTC patients who are planning to undergo surgery and are being considered for central lymph node dissection.",
+        "journal": "NPJ digital medicine",
+        "authors": [
+          "Tianhan Zhou",
+          "Yang Zhou",
+          "Zhongkai Ni",
+          "Hao Fang",
+          "Fan Wu",
+          "Yangyang Xie"
+        ],
+        "pub_date": "2026-Sep-12",
+        "doi": "10.1038/s41746-026-03203-2",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43218635/",
+        "journal_canonical": "npj Digital Medicine"
+      },
+      "score": {
+        "relevance_score": 2,
+        "topic_match": "없음",
+        "summary_kr": "본 연구는 갑상선 유두암(PTC) 환자의 중앙 림프절 전이(CLNM) 여부를 술 전에 예측하기 위해 방사선 영상 기반 라디오믹스 특성과 딥러닝을 결합한 모델을 개발했다. 2023-2024년 사이 934명의 PTC 환자 데이터를 사용하여 Thy-CLNM Fusion 모델을 구축하였으며, 검증 코호트에서 AUC 0.862, 민감도 78.9%, 특이도 79.3%의 성능을 달성했다. 조직병리학적 슬라이드 분석을 통해 모델의 해석가능성을 제시하여 위험 군별 영상 특성의 병리학적 의미를 규명했다.",
+        "key_points": [
+          "갑상선암 중앙 림프절 전이 예측을 위한 라디오믹스-딥러닝 통합 모델",
+          "934명 PTC 환자 코호트 기반 모델 개발 및 검증",
+          "조직병리학적 해석가능성을 통한 모델 신뢰도 향상"
+        ],
+        "reason": "갑상선암이라는 연구실 과제(대사질환, 임신성당뇨, 제2형 당뇨)와 무관한 질환이고, 단일 영상 모달리티 라디오믹스만 사용하여 다중오믹스 미포함, 약물반응/약물유해반응 예측과도 무관하므로 거의 관련성이 없음."
+      },
+      "project": "MFDS",
+      "subtopic": "코호트/바이오뱅크 × 다중오믹스 × AI"
+    }
+  ]
+}
