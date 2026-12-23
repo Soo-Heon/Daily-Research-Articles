@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-23",
+  "days_back": 1,
+  "threshold": 6,
+  "queries_run": 10,
+  "articles_found": 1,
+  "articles_scored": 1,
+  "articles_above_threshold": 0,
+  "results": [
+    {
+      "article": {
+        "pmid": "43226806",
+        "title": "Climate change- and environment-related factors and diabetes: an umbrella review of systematic reviews and meta-analyses.",
+        "abstract": "AIMS/HYPOTHESIS: The objective of this umbrella review was to systematically summarise and evaluate the existing evidence on how climate change-related and environmental exposures and mitigation strategies influence diabetes onset, management and progression. We also aimed to assess the environmental impact of diabetes care, focusing on type 1 diabetes, type 2 diabetes or gestational diabetes. METHODS: Systematic literature searches were performed in MEDLINE, Web of Science and Epistemonikos up to 27 March 2026. Systematic reviews with meta-analyses were included if they examined the effects of environmental and climate-related exposures, including air and noise pollution, extreme temperatures, extreme weather events and mitigation strategies (including non-motorised transportation, sustainable diets and green spaces or walkability) on the incidence, prevalence, management or progression of type 1 diabetes, type 2 diabetes or gestational diabetes. For each exposure-outcome pair, only one meta-analysis was selected, prioritising the most recent and comprehensive review if several met the inclusion criteria. The methodological quality of the included reviews was assessed by MeaSurement Tool to Assess Systematic Review (AMSTAR)-2 tool. The certainty of evidence (CoE) was assessed using the Grades of Recommendation, Assessment, Development and Evaluation (GRADE) approach. RESULTS: In total, 50 articles reporting 142 meta-analyses were included. Of these articles, 14 focused on air pollution, seven on noise pollution, six on extreme temperatures and weather events, 13 on sustainable diet, eight on non-motorised transportation and two on green spaces and walkability. Higher fine particulate matter (PM2.5) concentrations were associated with increased risk of type 2 diabetes (summary risk ratio [SRR] per 10 µg/m3 1.09 [95% CI 1.02, 1.17], n=15) and gestational diabetes (SRR [95% CI], assessed at the second trimester, 1.09 [1.05, 1.14], n=21); moderate CoE. Road traffic noise was linked to higher risk of type 2 diabetes (SRR [95% CI] per 10 dB: 1.07 [1.05, 1.09], n=10), and heat with higher risk of hospitalisation in people with diabetes (SRR [95% CI per 1°C: 1.01 [1.01, 1.01], n=4); both moderate CoE. For sustainable lifestyles, CoE was moderate for walking associated with lower type 2 diabetes incidence (SRR [95% CI per 2 h/week: 0.92 [0.85, 0.99], n=4) and improved type 2 diabetes management, including reduced HbA1c (mean difference [MD] [95% CI] -5.5 mmol/mol (-0.5%)[-8.5, -2.3], n=16), while vegan diets reduced BMI (MD [95% CI] -1.0 kg/m2 [-1.7, -0.4], n=5) and LDL-cholesterol (MD [95% CI] -0.2 mmol/l [-0.3, -0.0], n=5). The evidence was mainly based on meta-analyses of observational studies, with risk of bias being the main factor limiting the certainty of evidence. The methodological quality of the included reviews was mostly low or critically low, and findings from low- and middle-income countries were scarce. CONCLUSIONS/INTERPRETATION: Our findings indicate that climate change-related and environmental exposures adversely influence diabetes risk and progression, whereas mitigation strategies offer measurable benefits. Early evidence is available but further studies are needed. TRIAL REGISTRATION: PROSPERO registration no. CRD42024570980. FUNDING: This project was partly funded by the German Diabetes Foundation (DDS), project no. FP-0459-2024.",
+        "journal": "Diabetologia",
+        "authors": [
+          "Alexander Lang",
+          "Janett Barbaresko",
+          "Maria-Inti Metzendorf",
+          "Thaddäus Tönnies",
+          "Christian Herder",
+          "Manfred Krüger"
+        ],
+        "pub_date": "2026-Dec-22",
+        "doi": "10.1007/s00125-026-06951-8",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43226806/",
+        "journal_canonical": "Diabetologia"
+      },
+      "score": {
+        "relevance_score": 4,
+        "topic_match": "GDM",
+        "summary_kr": "본 우산 체계적 문헌고찰은 기후변화 및 환경 노출(대기오염, 소음, 극단 기후)과 완화 전략(지속가능한 식단, 운동, 녹지)이 제1형 당뇨, 제2형 당뇨, 임신성당뇨의 발병과 진행에 미치는 영향을 평가했습니다. PM2.5 고농도는 제2형 당뇨와 임신성당뇨 위험을 증가시키고(SRR 1.09), 걷기와 채식 식단은 HbA1c 감소 및 BMI 개선과 관련이 있었습니다. 50개 논문 142개 메타분석을 포함했으며, 근거 수준은 주로 중등도였고 관찰 연구 기반이었습니다.",
+        "key_points": [
+          "임신성당뇨 포함: PM2.5와 GDM 위험의 연관성 제시 (SRR 1.09, 95% CI 1.05-1.14)",
+          "당뇨 발병 및 진행 관련 환경 노출 요인 종합 평가",
+          "주로 관찰 연구 기반 메타분석으로 인과관계 추론 제한적, 저소득국 데이터 부족"
+        ],
+        "reason": "GDM→T2D 전환, microbiome, 유전체, 정밀 예측 모델 등 우리 연구 핵심 주제는 부재하며, 환경 노출과 당뇨의 역학적 연관성만 다루어 부분적 관련성만 존재합니다."
+      },
+      "project": "GDM",
+      "subtopic": "GDM → T2D 전환"
+    }
+  ]
+}
