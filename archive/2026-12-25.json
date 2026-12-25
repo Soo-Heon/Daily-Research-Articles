@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-25",
+  "days_back": 1,
+  "threshold": 6,
+  "queries_run": 10,
+  "articles_found": 1,
+  "articles_scored": 1,
+  "articles_above_threshold": 0,
+  "results": [
+    {
+      "article": {
+        "pmid": "43235258",
+        "title": "Deconstructing cervical cancer heterogeneity: squamous cell carcinoma subtypes and CCM2 vulnerability in adenocarcinoma.",
+        "abstract": "BACKGROUND: Cervical cancer, a leading female malignancy with marked histological heterogeneity, encompassing squamous cell carcinoma (SCC), adenocarcinoma (AC), adenosquamous carcinoma (ASC), and neuroendocrine carcinoma (NEC), which differ in prognosis and treatment response. However, the molecular features of these histotypes, particularly the rare ASC and NEC subtypes, remain incompletely understood, and a dedicated molecular classification for SCC is lacking, limiting the development of subtype-specific therapeutic strategies. METHODS: We performed deep proteomic profiling of 404 cervical cancer tissue samples, comprising 298 SCC, 74 AC, 22 ASC, and 10 NEC cases. Comparative proteomic, pathway enrichment, tumor microenvironment, survival, and machine-learning analyses were conducted to characterize subtype-specific molecular features, identify candidate therapeutic targets, and develop a prognostically relevant molecular classification system for SCC. RESULTS: Distinct proteomic signatures were observed between SCC and AC. AC was characterized by activation of epithelial-mesenchymal transition and glycoprotein metabolic pathways, and CCM2 was functionally validated as a candidate mediator of AC cell invasion and migration. SCC was classified into three cervical squamous molecular subtypes (CSMSs): CSMS1 (immunosuppressive), CSMS2 (immune-enriched), and CSMS3 (oxidative stress response). This classification significantly stratified patient survival in an independent external cohort (log-rank p = 0.022). Clinical-molecular subtype analysis showed the CSMS1 subtype had the poorest prognosis in specific subgroups (age > 45, BMI < 25 kg/m2, moderate differentiation, FIGO III/IV), especially with non-surgical treatment, supporting \"clinical + molecular\" stratification for high-risk identification. CONCLUSIONS: This large-scale proteomic study provides a comprehensive molecular landscape of the major histotypes of cervical cancer, identifies CCM2 as a potential therapeutic target associated with the aggressive phenotype of AC, and establishes a clinically relevant molecular classification system for SCC. Integrating the CSMS classification with conventional clinical characteristics may improve the identification of high-risk patients and facilitate precision management of cervical cancer.",
+        "journal": "Genome medicine",
+        "authors": [
+          "Hui Ye",
+          "Yue Feng",
+          "Zhao Wang",
+          "Guanting Pang",
+          "Luyu Ma",
+          "Xiaojuan Lv"
+        ],
+        "pub_date": "2026-Oct-05",
+        "doi": "10.1186/s13073-026-01784-x",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43235258/",
+        "journal_canonical": "Genome Medicine"
+      },
+      "score": {
+        "relevance_score": 2,
+        "topic_match": "없음",
+        "summary_kr": "본 연구는 404개의 자궁경부암 조직 샘플에 대해 심층 단백질체 프로파일링을 수행하여 조직학적 아형(SCC, AC, ASC, NEC)별 분자적 특성을 규명했습니다. 비교 단백질체학, 경로 풍부성 분석, 머신러닝을 활용하여 SCC를 3개의 분자 소분류(CSMS1-3)로 분류하고, AC에서 CCM2를 치료 표적으로 제시했습니다. 개발된 분자 분류 체계는 독립 코호트에서 환자 생존을 유의하게 층화하여 정밀의료 기반 환자 관리 개선을 제시합니다.",
+        "key_points": [
+          "다중-오믹스(단백질체) 기반 암 아형 분류 및 정밀의료 적용",
+          "머신러닝을 활용한 분자 분류 개발 및 외부 코호트 검증",
+          "임상-분자 통합 위험도 층화 전략으로 고위험군 식별"
+        ],
+        "reason": "자궁경부암은 우리 연구실 주요 질환(만성대사질환, 암)이 아니며, 약물반응/약물유해반응 예측, 당뇨/심혈관질환, GDM 등 핵심 연구 주제와 직접 관련이 없는 암 종특이적 연구로 관련성이 매우 낮습니다."
+      },
+      "project": "MFDS",
+      "subtopic": "오믹스 × 약물반응"
+    }
+  ]
+}
